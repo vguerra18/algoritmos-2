@@ -1,0 +1,25 @@
+# Compiled files
+*.o
+*.out
+*.exe
+*.a
+*.so
+
+# Executables (common exercise names)
+exer*
+!exer*.c
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Build directories
+build/
+dist/
+
+# System files
+.gitkeep
